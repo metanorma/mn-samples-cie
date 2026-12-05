@@ -1,0 +1,88 @@
+= Metanorma CIE samples
+
+image:https://github.com/metanorma/mn-samples-cie/workflows/generate/badge.svg["Build Status", link="https://github.com/metanorma/mn-samples-cie/actions?workflow=generate"]
+image:https://github.com/metanorma/mn-samples-cie/workflows/docker/badge.svg["Docker Build Status", link="https://github.com/metanorma/mn-samples-cie/actions?workflow=docker"]
+
+This document is available in its rendered forms here:
+
+* https://metanorma.github.io/mn-samples-cie/[Metanorma CIE samples (HTML)]
+
+
+== Source documents
+
+This repository carries Metanorma AsciiDoc transcriptions of five CIE Technical
+Notes published by the International Commission on Illumination
+(Commission Internationale de l'Éclairage, CIE):
+
+* CIE TN 001:2014, _Chromaticity Difference Specification for Light Sources_
+* CIE TN 010:2019, _Determination of the Optical Beam Axis, Centre Beam Intensity, and Beam Angle of Directional Light Sources_
+* CIE TN 014:2023, _Example Luminance Measurement Setup for UGR_
+* CIE TN 015:2023, _Second International Workshop on Circadian and Neurophysiological Photoreception_
+* CIE TN 016:2026, _A comprehensive checklist for reporting light characteristics in laboratory-based human studies using light as an intervention_
+
+The source documents are CIE publications and are not redistributed here. The
+transcriptions are sample Metanorma sources only; the CIE holds the copyright in
+the underlying publications.
+
+Each transcription is a single AsciiDoc file under `sources/`, named after the
+CIE document number, with its figures under `sources/images/`. Decisions taken
+while transcribing, and anything from a source document that could not be
+represented in Metanorma AsciiDoc, are recorded in `sources/TRANSCRIPTION-NOTES.adoc`.
+
+
+== Flavour
+
+There is no `metanorma-cie` gem. These samples therefore use the `iso` flavour
+(`:mn-document-class: iso`), which is the closest existing flavour to the
+document model CIE publications follow, with `:doctype: technical-report`
+standing in for the CIE "Technical Note" document type.
+
+
+== Fetching the document
+
+[source,sh]
+----
+git clone https://github.com/metanorma/mn-samples-cie/
+----
+
+
+== Installing Build Tools
+
+See https://www.metanorma.com/author/topics/install/
+
+
+== Running via Docker or locally
+
+If you have installed the build tools locally, and wish to run the
+locally-installed compilation tools, there is nothing further to set.
+
+If you don't want to deal with local dependencies, use the docker:
+
+[source,sh]
+----
+docker run -v "$(pwd)":/metanorma -w /metanorma -it metanorma/mn metanorma site generate . -o published -c metanorma.yml
+----
+
+
+== Building The Document
+
+[source,sh]
+----
+metanorma site generate . -o published -c metanorma.yml
+----
+
+
+A single Technical Note can be compiled on its own:
+
+[source,sh]
+----
+metanorma compile --agree-to-terms --no-install-fonts -x presentation,html sources/cie-tn-001-2014.adoc
+----
+
+
+The following outputs will be built:
+
+* Metanorma XML (https://github.com/metanorma/metanorma-model-iso) (`[filename].xml`)
+* HTML (`[filename].html`)
+* PDF (`[filename].pdf`)
+* Word DOC (`[filename].doc`)

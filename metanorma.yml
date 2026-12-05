@@ -1,0 +1,13 @@
+---
+metanorma:
+  source:
+    files:
+      - sources/cie-tn-001-2014.adoc
+      - sources/cie-tn-010-2019.adoc
+      - sources/cie-tn-014-2023.adoc
+      - sources/cie-tn-015-2023.adoc
+      - sources/cie-tn-016-2026.adoc
+
+  collection:
+    organization: "International Commission on Illumination"
+    name: "CIE Technical Notes in Metanorma"
