@@ -30,12 +30,13 @@ while transcribing, and anything from a source document that could not be
 represented in Metanorma AsciiDoc, are recorded in `sources/TRANSCRIPTION-NOTES.adoc`.
 
 
-== Flavour
+== Taste
 
-There is no `metanorma-cie` gem. These samples therefore use the `iso` flavour
-(`:mn-document-class: iso`), which is the closest existing flavour to the
-document model CIE publications follow, with `:doctype: technical-report`
-standing in for the CIE "Technical Note" document type.
+These samples use the `cie` taste of metanorma-taste
+(`:mn-document-class: cie`), built on the ISO document structure, with the
+`technical-note` document type (`:doctype: technical-note`). It publishes as the
+International Commission on Illumination (CIE) and prints the source's document
+identifiers, `CIE TN nnn:yyyy`.
 
 
 == Fetching the document

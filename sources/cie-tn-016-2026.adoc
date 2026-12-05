@@ -1,15 +1,14 @@
 = A comprehensive checklist for reporting light characteristics in laboratory-based human studies using light as an intervention
 :docnumber: 016
 :edition: 1
-:revdate: 2026-06
 :copyright-year: 2026
+:published-date: 2026-06
 :language: en
 :title-main-en: A comprehensive checklist for reporting light characteristics in laboratory-based human studies using light as an intervention
 :title-main-fr:
-:doctype: technical-report
+:doctype: technical-note
 :docstage: 60
 :docsubstage: 60
-:publisher: CIE
 :doi: 10.25039/TN.016.2026
 :toc:
 :sectnumlevels: 3
@@ -23,7 +22,7 @@
 :docfile: cie-tn-016-2026.adoc
 :imagesdir: images
 :block-unnumbered: table
-:mn-document-class: iso
+:mn-document-class: cie
 :mn-output-extensions: xml,html,pdf,rxl
 :local-cache-only:
 :data-uri-image:

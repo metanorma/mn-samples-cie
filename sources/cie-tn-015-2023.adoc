@@ -1,15 +1,14 @@
 = Second International Workshop on Circadian and Neurophysiological Photoreception
 :docnumber: 015
 :edition: 1
-:revdate: 2023-10
 :copyright-year: 2023
+:published-date: 2023-10
 :language: en
 :title-main-en: Second International Workshop on Circadian and Neurophysiological Photoreception
 :title-main-fr:
-:doctype: technical-report
+:doctype: technical-note
 :docstage: 60
 :docsubstage: 60
-:publisher: CIE
 :doi: 10.25039/TN.015.2023
 :toc:
 :sectnumlevels: 3
@@ -23,7 +22,7 @@
 :docfile: cie-tn-015-2023.adoc
 :imagesdir: images
 :block-unnumbered: table
-:mn-document-class: iso
+:mn-document-class: cie
 :mn-output-extensions: xml,html,pdf,rxl
 :local-cache-only:
 :data-uri-image:

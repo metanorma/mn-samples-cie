@@ -1,15 +1,14 @@
 = Chromaticity Difference Specification for Light Sources
 :docnumber: 001
 :edition: 1
-:revdate: 2014-06
 :copyright-year: 2014
+:published-date: 2014-06
 :language: en
 :title-main-en: Chromaticity Difference Specification for Light Sources
 :title-main-fr:
-:doctype: technical-report
+:doctype: technical-note
 :docstage: 60
 :docsubstage: 60
-:publisher: CIE
 :toc:
 :sectnumlevels: 3
 :stem:
@@ -22,7 +21,7 @@
 :docfile: cie-tn-001-2014.adoc
 :imagesdir: images
 :block-unnumbered: table
-:mn-document-class: iso
+:mn-document-class: cie
 :mn-output-extensions: xml,html,pdf,rxl
 :local-cache-only:
 :data-uri-image:

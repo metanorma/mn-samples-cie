@@ -1,15 +1,14 @@
 = Determination of the Optical Beam Axis, Centre Beam Intensity, and Beam Angle of Directional Light Sources
 :docnumber: 010
 :edition: 1
-:revdate: 2019-11
 :copyright-year: 2019
+:published-date: 2019-11
 :language: en
 :title-main-en: Determination of the Optical Beam Axis, Centre Beam Intensity, and Beam Angle of Directional Light Sources
 :title-main-fr:
-:doctype: technical-report
+:doctype: technical-note
 :docstage: 60
 :docsubstage: 60
-:publisher: CIE
 :doi: 10.25039/TN.010.2019
 :toc:
 :sectnumlevels: 3
@@ -23,7 +22,7 @@
 :docfile: cie-tn-010-2019.adoc
 :imagesdir: images
 :block-unnumbered: table
-:mn-document-class: iso
+:mn-document-class: cie
 :mn-output-extensions: xml,html,pdf,rxl
 :local-cache-only:
 :data-uri-image:
