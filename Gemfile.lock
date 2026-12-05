@@ -485,7 +485,7 @@ GEM
     iso-639 (0.3.8)
       csv
     iso639 (1.4.0)
-    isodoc (3.7.43)
+    isodoc (3.7.44)
       base64 (>= 0.1.0)
       bigdecimal
       csv
@@ -655,7 +655,7 @@ GEM
       webrick (~> 1.7)
       webrobots (~> 0.1.2)
     memo_wise (1.13.0)
-    metanorma (2.5.37)
+    metanorma (2.5.38)
       asciidoctor
       concurrent-ruby
       csv
@@ -848,7 +848,7 @@ GEM
       thor (~> 1.0)
     metanorma-ribose (2.9.4)
       metanorma-generic (~> 3.5.1)
-    metanorma-standoc (3.5.45)
+    metanorma-standoc (3.5.47)
       addressable (~> 2.8)
       asciidoctor (~> 2.0.0)
       base64
@@ -871,7 +871,7 @@ GEM
       svg_conform (~> 0.2.7)
       uri
       vectory (~> 0.13, >= 0.13.2)
-    metanorma-taste (1.1.33)
+    metanorma-taste (1.1.35)
       lutaml-model (~> 0.8.156)
     metanorma-un (0.12.27)
       iso-639
@@ -907,7 +907,7 @@ GEM
       metanorma-utils (>= 2.0.0)
       tsort
       uri
-    mn2pdf (2.80)
+    mn2pdf (2.81)
     mnconvert (1.89.0)
     moxml (0.6.36)
     multi_json (1.21.2)
@@ -1103,16 +1103,16 @@ GEM
     rexml (3.4.5)
     rfcxml (0.4.6)
       lutaml-model (~> 0.8.0)
-    rhoella (0.3.1)
+    rhoella (0.3.3)
       rb_sys (~> 0.9.130)
-    rhoella (0.3.1-aarch64-linux)
-    rhoella (0.3.1-aarch64-linux-musl)
-    rhoella (0.3.1-arm-linux)
-    rhoella (0.3.1-arm-linux-musl)
-    rhoella (0.3.1-arm64-darwin)
-    rhoella (0.3.1-x86_64-darwin)
-    rhoella (0.3.1-x86_64-linux)
-    rhoella (0.3.1-x86_64-linux-musl)
+    rhoella (0.3.3-aarch64-linux)
+    rhoella (0.3.3-aarch64-linux-musl)
+    rhoella (0.3.3-arm-linux)
+    rhoella (0.3.3-arm-linux-musl)
+    rhoella (0.3.3-arm64-darwin)
+    rhoella (0.3.3-x86_64-darwin)
+    rhoella (0.3.3-x86_64-linux)
+    rhoella (0.3.3-x86_64-linux-musl)
     rhoella-cldr (0.2.4)
     roman-numerals (0.3.0)
     rouge (5.1.0)
@@ -1481,7 +1481,7 @@ CHECKSUMS
   io-console (0.9.5) sha256=83dd9bbf4c4680416629245b39cd4212eb5f4d9a4ea91804870c1f6b846414d5
   iso-639 (0.3.8) sha256=48b8104a4b55367fda347609e36ef8eeb3a0b4d048b36365371c274958be7535
   iso639 (1.4.0) sha256=819b2a085a102c146d4f259a4cd520ecf788738ec1e837848527db993857143d
-  isodoc (3.7.43) sha256=c8511bee01de026f8579d4207b5feba9d4eeb3e0bcaf594cc1691c9d23d27148
+  isodoc (3.7.44) sha256=c67cbda977429a270b43966d6c08ef3558edfdba7200bf2c804a772396200e3a
   isodoc-i18n (1.5.6) sha256=18ddd3e8a1b750ad796f7f8278026e21d05e698c48c8266e0fccabbc9b46a745
   isoics (0.1.13) sha256=57d3a1e30817e03fe8e2442bf62ec5b17e101bae0eea2c0f507030fe834c7482
   japanese_calendar (0.4.2) sha256=4357d4232215f498f905204d503d0cf4b88999e3be589e5e4e1168ca27e6c11d
@@ -1530,7 +1530,7 @@ CHECKSUMS
   matrix (0.4.3) sha256=a0d5ab7ddcc1973ff690ab361b67f359acbb16958d1dc072b8b956a286564c5b
   mechanize (2.14.3) sha256=077f891f4569ccbb2abe11dc95e5164ad8ec415be64f021e4055a4fe27a5ff32
   memo_wise (1.13.0) sha256=30220c38c4cef410849bc73553c58664dc2c91c6379e4a1df22aea02358b716b
-  metanorma (2.5.37) sha256=3534d4eebdf2a497df2b23954cf5b60469c09c0877c87447d60bf30e3589e2c2
+  metanorma (2.5.38) sha256=959d514ba545b87f74a6f8d20d63e916ca8f0376d99993d27cd9f33de0e2a875
   metanorma-bipm (2.9.6) sha256=fd187c0339e17156577d7f2c7fcfddb3b63720a009a0a1e21cf6608d0b48aaca
   metanorma-cc (2.9.6) sha256=16e26edc978b384ed20c486e49f02360a2301e8a0120cbfe05a677809a0ff742
   metanorma-cli (1.19.0) sha256=21efb24aa43f692943144c6a1cd21815ea35bed39cd1044daf20fdbe96097b07
@@ -1557,8 +1557,8 @@ CHECKSUMS
   metanorma-plugin-plantuml (1.0.17) sha256=932a2d96efd9b993c8d87de3d7d49d017e3f79056962a4d54d88abd5373c38a6
   metanorma-release (0.2.28) sha256=470a9fddf5afb5d95505ab1d0637c637a4c3c8030da3ea71134c6f8dd9e6c441
   metanorma-ribose (2.9.4) sha256=032bb91fe824c125005f57ce77fd23fe0109a943f90a8acce91b5d5da5ceafd4
-  metanorma-standoc (3.5.45) sha256=72330f38b926dd0543b03e52a53a89b1b1170d3fd92b1234642ef7c33490d8f7
-  metanorma-taste (1.1.33) sha256=b7c955d3467d6ecf6efac1fe753afb03aee83c2c968e44276b52d47868fdad61
+  metanorma-standoc (3.5.47) sha256=84004eef439eca70962f7c7f81029d0dcb07de87446dc2184dabb493b6e86699
+  metanorma-taste (1.1.35) sha256=b9bac0a7e1acd721bcdbfaff9b7b22e7f7a40d3b8839fe0e077f759761264294
   metanorma-un (0.12.27) sha256=9a4cdc4b8c75001561073465f3569b6a65584e9d1121a2d91561eeed2f45b0fb
   metanorma-utils (2.0.17) sha256=405f25cd704eda99de5be515044062447fb12973212c3a92b48ca458d476b89f
   mime-types (3.7.1) sha256=9b985a987dc09f3ff2c6ad9ca61a8f4eea7b75ff33c55c101ae7251198590064
@@ -1567,7 +1567,7 @@ CHECKSUMS
   minitest (6.1.0) sha256=ff373595aa8888631e8a5463986a76b3845346ae6d7fa46e139c1633d418076e
   mml (2.4.10) sha256=a109df9d7e47b04cf951797ded3dabf7de75a0b01220d9cad1e75963e10edd4c
   mn-requirements (0.5.18) sha256=77178ce963b0c233e5dbe5d572dbc6e9464a5925570e63c97da76582f4bf66c9
-  mn2pdf (2.80) sha256=2e9a4f0984b9f151f8235abd8dc05d90faf12f0971f63c1424c0705a36370076
+  mn2pdf (2.81) sha256=854abcb862695b0a0529f2a6d50bed8a43c9781b66ab7ec6941f339cfed600d8
   mnconvert (1.89.0) sha256=02edfbf41118a8ff767f7c04f44db0c1faaed84e326f417fb24c4ed4e25f4b53
   moxml (0.6.36) sha256=5f313c9677e25724b792e5dd570c251901e6e5d333be571f7eda532b832860ab
   multi_json (1.21.2) sha256=245531eaf54bdba57aba515ff08b4503505c5e09911daa89c5a561e2f85bea8e
@@ -1642,15 +1642,15 @@ CHECKSUMS
   reline (0.7.0) sha256=5b012d8e55dbf9d450f12bde2cf7d15ff546ae80b3f8f3b30e570d431815583d
   rexml (3.4.5) sha256=65533089925a7cdfd416ba865d44f5bb1d13e106a3d7f2551de678e7bcd3be24
   rfcxml (0.4.6) sha256=b8d06a6742090a80120a97ecd7247223ddb5219a98de07a014f4218fa1a2aeb5
-  rhoella (0.3.1) sha256=3ed393b69223bc1457f54d52044ce1c1945620133930116c11a1698dfb382953
-  rhoella (0.3.1-aarch64-linux) sha256=02f4e092c069a4145f9b73f809d3d6515b462ed7b52218e552302e0a9fd502b3
-  rhoella (0.3.1-aarch64-linux-musl) sha256=c4b3a1fe5e6c3389968a2382f0eacb30e04e279caed7b2a914ec912549311aa5
-  rhoella (0.3.1-arm-linux) sha256=0d3fed085c3130aa13ad471accb20dbec69cdcba58dad47b6d76ba3e08e24210
-  rhoella (0.3.1-arm-linux-musl) sha256=a755ded54ff84d2fa2431d8857ed7ef146be40302ebceb45915b341dde502afe
-  rhoella (0.3.1-arm64-darwin) sha256=a0e219efeca5d59b86ecc21f49cbfa1a4df250241de4fbbbe3f32acfb158b60a
-  rhoella (0.3.1-x86_64-darwin) sha256=1ec46c3c614dd7107084027e12dcd5be3004fca7ff8778e405782b4b306dd702
-  rhoella (0.3.1-x86_64-linux) sha256=8a24957ad2aeb521f06c761033d2f2b3ca73571dcac08fde5472f44ae9b81209
-  rhoella (0.3.1-x86_64-linux-musl) sha256=954a9a558fe5fd00bb592f8e4fa5096eacff27e2882ffe783d6bf31ae7b2af89
+  rhoella (0.3.3) sha256=90bd5e706569ed095d667beb755e96d4d2014c3ad119d042a37a5b616dc6e298
+  rhoella (0.3.3-aarch64-linux) sha256=a4c436392726e534ee83b411a8eb0dd8a721dd35030af16edce7772d8a9c9a59
+  rhoella (0.3.3-aarch64-linux-musl) sha256=35e47956a745db3b38f909b79342e6ce663e25318331ea166f6b38b976e776e3
+  rhoella (0.3.3-arm-linux) sha256=3e881c3b448111b327ec0fa1b7c3090f95733321a00f93237c8306b9d679e120
+  rhoella (0.3.3-arm-linux-musl) sha256=6e3c053904afb918c8337a6981888f58766b05dac97238b24dd28b8e4a5291e5
+  rhoella (0.3.3-arm64-darwin) sha256=3d86e02460fa5160e7ca68839144c496edc49f0f1473370a8573867396f261ed
+  rhoella (0.3.3-x86_64-darwin) sha256=a6235e0640335de9bd3fa22baeabdf462c0f9d9bc1b6377c42afdc9129fd97ed
+  rhoella (0.3.3-x86_64-linux) sha256=92b45f7cae276d1386439a35bb0c23f7944cdb10c5f7327f679c399d77265fb3
+  rhoella (0.3.3-x86_64-linux-musl) sha256=9908238218fab5cb7f47cd4011c43ae695780c218d96e50fb6220144d1910123
   rhoella-cldr (0.2.4) sha256=d97ba27415372594d56687277d313ff3e1b85504503c41579eb21021ec4d9ad5
   roman-numerals (0.3.0) sha256=76f3d7c4b4da10e2352764d3b7d0da27af60eff1fd4c0b02d2415db82908ca24
   rouge (5.1.0) sha256=b77c632842ab7f5147940212f0345808cccfbce864fd5b631d7d12a35ac85452
