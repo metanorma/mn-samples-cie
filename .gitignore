@@ -1,0 +1,15 @@
+\.DS_Store
+.swp
+.tmp.xml
+.history/
+*.err
+*.html
+*.xml
+*.rxl
+*.abort
+*.asciidoc.log.txt
+*.presentation.xml
+/_site
+/published
+relaton/
+/iev
