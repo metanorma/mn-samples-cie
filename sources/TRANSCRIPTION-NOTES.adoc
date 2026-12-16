@@ -9,24 +9,18 @@ The source documents are CIE publications and are not redistributed in this
 repository.
 
 
-== Taste and document type
+== Flavor and document type
 
-The transcriptions use the `cie` taste of metanorma-taste
-(`:mn-document-class: cie`), built on the ISO document structure: foreword,
-introduction, numbered clauses, terms, annexes, reference list. The taste adds
-the `technical-note` document type (`:doctype: technical-note`), and the
-document identifier renders as the source's `CIE TN nnn:yyyy`.
-
-One consequence of the ISO document structure remains visible in the rendered
-output: the clause headed `Terminology` in CIE TN 010 and the clause headed
-`References` in all five documents are renamed by the ISO base to
-`Terms and definitions` and `Bibliography` respectively. The source headings are
-retained in the AsciiDoc; only the rendered labels differ.
+The transcriptions use the `metanorma-cie` flavor (`:mn-document-class: cie`),
+built on the ISO document structure: foreword, introduction, numbered clauses,
+terms, annexes, reference list. The flavor provides the `technical-note`
+document type (`:doctype: technical-note`), the CIE terminology and references
+labels, and the document identifier in the source's `CIE TN nnn:yyyy` form.
 
 
 == Conventions applied to all five documents
 
-* The taste supplies the publisher, the International Commission on Illumination
+* The flavor supplies the publisher, the International Commission on Illumination
   (CIE), and the copyright notice; the sources carry no `:publisher:`.
 * The source's publication month is carried as `:published-date:`. `:revdate:`
   would be read by the ISO base as a draft version and would print a draft tag
@@ -38,7 +32,7 @@ retained in the AsciiDoc; only the rendered labels differ.
 * The printed `CONTENTS` page is generated from `:toc:` and is not transcribed.
 * The CIE logo on each cover is a trademark and is not reproduced.
 * The clause titled `Introduction` carries `[heading=clause]`, following the
-  idiom already used in mn-samples-iec. Without it the ISO flavour renders
+  idiom already used in mn-samples-iec. Without it the ISO base renders
   `Introduction` as an unnumbered preface element and every following clause
   number would be one lower than in the source. CIE numbers `Introduction` as
   clause 1.
@@ -48,8 +42,8 @@ retained in the AsciiDoc; only the rendered labels differ.
 * `:block-unnumbered: table` keeps the contributor and participant lists
   unnumbered, so that each document's numbered tables keep the numbers the
   source gives them.
-* Tables inside an annex are numbered `Table A.1` by the flavour, where the
-  source says `Table 1`. This affects CIE TN 010 Annex A.
+* Tables are numbered sequentially through the document, including annexes,
+  matching the source's `Table 1` in CIE TN 010 Annex A.
 * Formula blocks use the `[stem]` + `++++` idiom, which is the form that emits a
   `<formula>` element and matches the sibling sample repositories.
 * Decimal commas are preserved exactly as the source prints them (for example
