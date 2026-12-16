@@ -676,6 +676,9 @@ GEM
       plurimath (~> 0.12)
     metanorma-cc (2.9.6)
       metanorma-generic (~> 3.5.1)
+    metanorma-cie (0.1.0)
+      metanorma-iso (>= 3.4.2)
+      pubid (~> 2.0.3)
     metanorma-cli (1.19.0)
       canon (>= 0.2.12)
       expressir (~> 2.5.0)
@@ -1371,6 +1374,7 @@ PLATFORMS
   x86_64-linux-musl
 
 DEPENDENCIES
+  metanorma-cie
   metanorma-cli
 
 CHECKSUMS
@@ -1533,6 +1537,7 @@ CHECKSUMS
   metanorma (2.5.38) sha256=959d514ba545b87f74a6f8d20d63e916ca8f0376d99993d27cd9f33de0e2a875
   metanorma-bipm (2.9.6) sha256=fd187c0339e17156577d7f2c7fcfddb3b63720a009a0a1e21cf6608d0b48aaca
   metanorma-cc (2.9.6) sha256=16e26edc978b384ed20c486e49f02360a2301e8a0120cbfe05a677809a0ff742
+  metanorma-cie (0.1.0) sha256=6baecbee79b7b4710df88dfafd506a7c36af26d703de1b503a6a1784f372d434
   metanorma-cli (1.19.0) sha256=21efb24aa43f692943144c6a1cd21815ea35bed39cd1044daf20fdbe96097b07
   metanorma-core (0.2.15) sha256=341992c5fdb6892807d342d50fea3a2edb3120c99b04083eab25bad9a0bbe4c9
   metanorma-document (0.5.29) sha256=61a3510a8617111ce199028044e3558b340bc4727f96c444c6cc31577a1dbf9f
