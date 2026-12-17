@@ -55,6 +55,10 @@ The following experts are gratefully acknowledged for the measurement setup and 
 
 <<<
 
+[[doctitle]]
+[%unnumbered]
+== EXAMPLE LUMINANCE MEASUREMENT SETUP FOR UGR
+
 [[summary]]
 [%unnumbered]
 == Summary

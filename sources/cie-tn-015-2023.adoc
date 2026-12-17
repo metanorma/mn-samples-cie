@@ -76,6 +76,10 @@ The Division Reportership was commissioned by the former Division Director of Di
 
 <<<
 
+[[doctitle]]
+[%unnumbered]
+== Second International Workshop on Circadian and Neurophysiological Photoreception
+
 [[summary]]
 [%unnumbered]
 == Summary
