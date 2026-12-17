@@ -36,6 +36,8 @@ This Technical Note has been prepared by CIE Technical Committee 2-78 of Divisio
 
 Any mention of organizations or products does not imply endorsement by the CIE. Whilst every care has been taken in the compilation of any lists, up to the time of going to press, these may not be comprehensive.
 
+<<<
+
 The following members of TC 2-78 "The Goniophotometry of Lamps and Luminaires" took part in the preparation of this Technical Note. The committee comes under Division 2 "Physical Measurement of Light and Radiation".
 
 [cols="2,3",width=50%]
@@ -48,6 +50,8 @@ The following members of TC 2-78 "The Goniophotometry of Lamps and Luminaires" t
 | Reiners, T. | Germany
 | Vandermeersch, G. | Belgium
 |===
+
+<<<
 
 [[summary]]
 [%unnumbered]
@@ -355,20 +359,20 @@ Centre-beam intensity: 549,68 cd
 [bibliography]
 == References
 
-* [[[BERGEN2012,Bergen 2012]]], BERGEN, A.S.J. 2012. A practical method of comparing luminous intensity distributions. _Lighting Res. Technol._ 2012; 44: 27–36.
+* [[[BERGEN2012,nofetch(Bergen 2012)]]], BERGEN, A.S.J. 2012. A practical method of comparing luminous intensity distributions. _Lighting Res. Technol._ 2012; 44: 27–36.
 
-* [[[BERGENBLATTNER2017,Bergen and Blattner 2017]]], BERGEN, A.S.J., BLATTNER, P. 2017. Definition and determination of the beam axis and beam angle of complex luminous intensity distributions. _CIE x044:2017_. Vienna: CIE. DOI 10.25039/x44.2017.PP11
+* [[[BERGENBLATTNER2017,nofetch(Bergen and Blattner 2017)]]], BERGEN, A.S.J., BLATTNER, P. 2017. Definition and determination of the beam axis and beam angle of complex luminous intensity distributions. _CIE x044:2017_. Vienna: CIE. DOI 10.25039/x44.2017.PP11
 
-* [[[CIE1987,CIE 1987]]], CIE 1987. _CIE 070:1987. The measurement of absolute luminous intensity distributions_. Vienna: CIE.
+* [[[CIE1987,nofetch(CIE 1987)]]], CIE 1987. _CIE 070:1987. The measurement of absolute luminous intensity distributions_. Vienna: CIE.
 
-* [[[CIE1996,CIE 1996]]], CIE 1996. _CIE 121:1996. The Photometry & Goniophotometry of Luminaires_. Vienna: CIE.
+* [[[CIE1996,nofetch(CIE 1996)]]], CIE 1996. _CIE 121:1996. The Photometry & Goniophotometry of Luminaires_. Vienna: CIE.
 
-* [[[CIE2015,CIE 2015]]], CIE 2015. _CIE S 025/E:2015. Test Method for LED Lamps, LED Luminaires and LED Modules_. Vienna: CIE.
+* [[[CIE2015,nofetch(CIE 2015)]]], CIE 2015. _CIE S 025/E:2015. Test Method for LED Lamps, LED Luminaires and LED Modules_. Vienna: CIE.
 
-* [[[CEN2012,CEN 2012]]], CEN 2012. _EN 13032-1:2004+A1:2012, Light and lighting -- Measurement and presentation of photometric data of lamps and luminaires -- Part 1: Measurement and file format_.
+* [[[CEN2012,nofetch(CEN 2012)]]], CEN 2012. _EN 13032-1:2004+A1:2012, Light and lighting -- Measurement and presentation of photometric data of lamps and luminaires -- Part 1: Measurement and file format_.
 
-* [[[IEC2010,IEC 2010]]], IEC 2010. _IEC TR 61341:2010 Method of measurement of centre beam intensity and beam angle(s) of reflector lamps_, Edition 2.0, Geneva: IEC.
+* [[[IEC2010,nofetch(IEC 2010)]]], IEC 2010. _IEC TR 61341:2010 Method of measurement of centre beam intensity and beam angle(s) of reflector lamps_, Edition 2.0, Geneva: IEC.
 
-* [[[IECCDV60050-845,IEC CDV 60050-845:2018]]], _IEC CDV 60050-845:2018 International Electrotechnical Vocabulary (IEV) -- Part 845: Lighting_.
+* [[[IECCDV60050-845,nofetch(IEC CDV 60050-845:2018)]]], _IEC CDV 60050-845:2018 International Electrotechnical Vocabulary (IEV) -- Part 845: Lighting_.
 
-* [[[IEC60050-845,IEC 60050-845:–]]], IEC. _IEC 60050-845:–, International Electrotechnical Vocabulary (IEV) -- Part 845: Lighting_. Under preparation. Stage at the time of publication: IEC CDV 60050-845:2018.
+* [[[IEC60050-845,nofetch(IEC 60050-845:–)]]], IEC. _IEC 60050-845:–, International Electrotechnical Vocabulary (IEV) -- Part 845: Lighting_. Under preparation. Stage at the time of publication: IEC CDV 60050-845:2018.

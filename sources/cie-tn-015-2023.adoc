@@ -36,6 +36,8 @@ This Technical Note has been prepared by CIE Division Reporter 6-46 of Division 
 
 Any mention of organizations or products does not imply endorsement by the CIE. Whilst every care has been taken in the compilation of any lists, up to the time of going to press, these may not be comprehensive.
 
+<<<
+
 This Technical Note has been prepared by DR 6-46 "Second International Workshop on Circadian and Neurophysiological Photoreception". The Division Reportership comes under Division 6 "Photobiology and Photochemistry".
 
 The following 18 members of the Second International Workshop on Circadian and Neurophysiological Photoreception, 2019 ("the workshop") took part in the preparation of this Working Draft Technical Note.
@@ -71,6 +73,8 @@ Advisors:
 |===
 
 The Division Reportership was commissioned by the former Division Director of Division 6, John O'Hagan, but since the summer of 2019 has reported to its present Division Director, Luc Schlangen.
+
+<<<
 
 [[summary]]
 [%unnumbered]
@@ -326,56 +330,56 @@ The 2019 workshop consensus is that, through our responses to light exposures, o
 [bibliography]
 == References
 
-* [[[ALLEN2018,Allen et al. 2018]]], ALLEN, A.E., HAZELHOFF, E.M., MARTIAL, F.P., CAJOCHEN, C. and LUCAS, R.J., 2018. Exploiting metamerism to regulate the impact of a visual display on alertness and melatonin suppression independent of visual appearance. _Sleep_ 41(8), p.zsy100. http://dx.doi.org/10.1093/sleep/zsy100
+* [[[ALLEN2018,nofetch(Allen et al. 2018)]]], ALLEN, A.E., HAZELHOFF, E.M., MARTIAL, F.P., CAJOCHEN, C. and LUCAS, R.J., 2018. Exploiting metamerism to regulate the impact of a visual display on alertness and melatonin suppression independent of visual appearance. _Sleep_ 41(8), p.zsy100. http://dx.doi.org/10.1093/sleep/zsy100
 
-* [[[BIPM2019,BIPM 2019]]], BIPM, 2019. _The International System of Units (SI), 9th edition of the SI Brochure_. Sèvres: Bureau International des Poids et Mesures. [Accessed 29 June 2022]. Available from: www.bipm.org/en/publications/si-brochure). https://doi.org/10.6028/NIST.SP.330-2019
+* [[[BIPM2019,nofetch(BIPM 2019)]]], BIPM, 2019. _The International System of Units (SI), 9th edition of the SI Brochure_. Sèvres: Bureau International des Poids et Mesures. [Accessed 29 June 2022]. Available from: www.bipm.org/en/publications/si-brochure). https://doi.org/10.6028/NIST.SP.330-2019
 
-* [[[BRAINARD1997,Brainard et al. 1997]]], BRAINARD, G.C., ROLLAG, M.D. and HANIFIN, J.P., 1997. Photic regulation of melatonin in humans: ocular and neural signal transduction. _Journal of Biological Rhythms_, 12(6), pp.537-546. http://dx.doi.org/10.1177/074873049701200608
+* [[[BRAINARD1997,nofetch(Brainard et al. 1997)]]], BRAINARD, G.C., ROLLAG, M.D. and HANIFIN, J.P., 1997. Photic regulation of melatonin in humans: ocular and neural signal transduction. _Journal of Biological Rhythms_, 12(6), pp.537-546. http://dx.doi.org/10.1177/074873049701200608
 
-* [[[BROWN2020,Brown 2020]]], BROWN, T.M., 2020. Melanopic illuminance defines the magnitude of human circadian light responses under a wide range of conditions. _Journal of Pineal Research_, 69(1), p.e12655. http://dx.doi.org/10.1111/jpi.12655
+* [[[BROWN2020,nofetch(Brown 2020)]]], BROWN, T.M., 2020. Melanopic illuminance defines the magnitude of human circadian light responses under a wide range of conditions. _Journal of Pineal Research_, 69(1), p.e12655. http://dx.doi.org/10.1111/jpi.12655
 
-* [[[BROWN2022,Brown et al. 2022]]], BROWN, T.M., BRAINARD, G.C., CAJOCHEN, C., CZEISLER, C.A., HANIFIN, J.P., LOCKLEY, S.W., LUCAS, R.J., MÜNCH, M., O'HAGAN, J.B., PEIRSON, S.N., PRICE, L.L.A., ROENNEBERG, T., SCHLANGEN, L.J.M., SKENE, D.J., SPITSCHAN, M., VETTER, C., ZEE, P.C. and WRIGHT JR, K.P., 2022. Recommendations for daytime, evening, and nighttime indoor light exposure to best support physiology, sleep, and wakefulness in healthy adults. _PLoS Biology_, 20(3), pp.e3001571:1-24. http://dx.doi.org/10.1371/journal.pbio.3001571
+* [[[BROWN2022,nofetch(Brown et al. 2022)]]], BROWN, T.M., BRAINARD, G.C., CAJOCHEN, C., CZEISLER, C.A., HANIFIN, J.P., LOCKLEY, S.W., LUCAS, R.J., MÜNCH, M., O'HAGAN, J.B., PEIRSON, S.N., PRICE, L.L.A., ROENNEBERG, T., SCHLANGEN, L.J.M., SKENE, D.J., SPITSCHAN, M., VETTER, C., ZEE, P.C. and WRIGHT JR, K.P., 2022. Recommendations for daytime, evening, and nighttime indoor light exposure to best support physiology, sleep, and wakefulness in healthy adults. _PLoS Biology_, 20(3), pp.e3001571:1-24. http://dx.doi.org/10.1371/journal.pbio.3001571
 
-* [[[CIE2004,CIE 2004]]], CIE, 2004. _CIE S 010/E:2004. Photometry -- The CIE System of Physical Photometry_. Vienna: CIE. http://dx.doi.org/10.25039/TR.018.2019
+* [[[CIE2004,nofetch(CIE 2004)]]], CIE, 2004. _CIE S 010/E:2004. Photometry -- The CIE System of Physical Photometry_. Vienna: CIE. http://dx.doi.org/10.25039/TR.018.2019
 
-* [[[CIE2015,CIE 2015]]], CIE, 2015. _CIE TN 003:2015. Report on the First International Workshop on Circadian and Neurophysiological Photometry, 2013_. Vienna: CIE. (Accessed 2022 Jun 29 at cie.co.at/publications/technical-notes)
+* [[[CIE2015,nofetch(CIE 2015)]]], CIE, 2015. _CIE TN 003:2015. Report on the First International Workshop on Circadian and Neurophysiological Photometry, 2013_. Vienna: CIE. (Accessed 2022 Jun 29 at cie.co.at/publications/technical-notes)
 
-* [[[CIE2018,CIE 2018]]], CIE, 2018. _CIE S 026/E:2018. CIE System for Metrology of Optical Radiation for ipRGC-Influenced Responses to Light_. Vienna: CIE. http://doi.org/10.25039/S026.2018
+* [[[CIE2018,nofetch(CIE 2018)]]], CIE, 2018. _CIE S 026/E:2018. CIE System for Metrology of Optical Radiation for ipRGC-Influenced Responses to Light_. Vienna: CIE. http://doi.org/10.25039/S026.2018
 
-* [[[CIE2019,CIE 2019]]], CIE, 2019. _CIE Position Statement on Non-Visual Effects of Light_. Vienna: CIE. [Accessed 25 June 2022]. Available from: https://cie.co.at/publications/cie-position-statements
+* [[[CIE2019,nofetch(CIE 2019)]]], CIE, 2019. _CIE Position Statement on Non-Visual Effects of Light_. Vienna: CIE. [Accessed 25 June 2022]. Available from: https://cie.co.at/publications/cie-position-statements
 
-* [[[DEZEEUW2019,de Zeeuw et al. 2019]]], DE ZEEUW, J., PAPAKONSTANTINOU, A., NOWOZIN, C., STOTZ, S., ZALESKA, M., HÄDEL, S., BES, F., MÜNCH, M. and KUNZ, D., 2019. Living in biological darkness: Objective sleepiness and the pupillary light responses are affected by different metameric lighting conditions during daytime. _Journal of Biological Rhythms_, 34(4), pp.410-431. http://dx.doi.org/10.1177/0748730419847845
+* [[[DEZEEUW2019,nofetch(de Zeeuw et al. 2019)]]], DE ZEEUW, J., PAPAKONSTANTINOU, A., NOWOZIN, C., STOTZ, S., ZALESKA, M., HÄDEL, S., BES, F., MÜNCH, M. and KUNZ, D., 2019. Living in biological darkness: Objective sleepiness and the pupillary light responses are affected by different metameric lighting conditions during daytime. _Journal of Biological Rhythms_, 34(4), pp.410-431. http://dx.doi.org/10.1177/0748730419847845
 
-* [[[GIMENEZ2016,Gimenez et al. 2016]]], GIMENEZ, M., SCHLANGEN, L., LANG, D., BEERSMA, D.G., NOVOTNY, P., PLISCHKE, H., WULFF, K., LINEK, M., CAJOHEN, C., LÖFFLER, J., LASAUSKAITE, R., BHUSAL, P. and HALONEN, L., 2016. _D3.7 Report on metric to quantify biological light exposure doses_. Accelerate SSL Innovation for Europe. [Accessed 29 June 2022]. Available from http://lightingforpeople.eu/human-centric-lighting-downloads/)
+* [[[GIMENEZ2016,nofetch(Gimenez et al. 2016)]]], GIMENEZ, M., SCHLANGEN, L., LANG, D., BEERSMA, D.G., NOVOTNY, P., PLISCHKE, H., WULFF, K., LINEK, M., CAJOHEN, C., LÖFFLER, J., LASAUSKAITE, R., BHUSAL, P. and HALONEN, L., 2016. _D3.7 Report on metric to quantify biological light exposure doses_. Accelerate SSL Innovation for Europe. [Accessed 29 June 2022]. Available from http://lightingforpeople.eu/human-centric-lighting-downloads/)
 
-* [[[GOOLEY2010,Gooley et al. 2010]]], GOOLEY, J.J., RAJARATNAM, S.M., BRAINARD, G.C., KRONAUER, R.E., CZEISLER, C.A. and LOCKLEY, S.W., 2010. Spectral responses of the human circadian system depend on the irradiance and duration of exposure to light. _Science Translational Medicine_, 2(31), pp.31ra33-31ra33. http://dx.doi.org/10.1126/scitranslmed.3000741
+* [[[GOOLEY2010,nofetch(Gooley et al. 2010)]]], GOOLEY, J.J., RAJARATNAM, S.M., BRAINARD, G.C., KRONAUER, R.E., CZEISLER, C.A. and LOCKLEY, S.W., 2010. Spectral responses of the human circadian system depend on the irradiance and duration of exposure to light. _Science Translational Medicine_, 2(31), pp.31ra33-31ra33. http://dx.doi.org/10.1126/scitranslmed.3000741
 
-* [[[LOCKLEY2003,Lockley et al. 2003]]], LOCKLEY, S.W., BRAINARD, G.C. and CZEISLER, C.A., 2003. High sensitivity of the human circadian melatonin rhythm to resetting by short wavelength light. _The Journal of Clinical Endocrinology and Metabolism_, 88(9), pp.4502-4505. http://dx.doi.org/10.1210/jc.2003-030570
+* [[[LOCKLEY2003,nofetch(Lockley et al. 2003)]]], LOCKLEY, S.W., BRAINARD, G.C. and CZEISLER, C.A., 2003. High sensitivity of the human circadian melatonin rhythm to resetting by short wavelength light. _The Journal of Clinical Endocrinology and Metabolism_, 88(9), pp.4502-4505. http://dx.doi.org/10.1210/jc.2003-030570
 
-* [[[LUCAS2014,Lucas et al. 2014]]], LUCAS, R.J., PEIRSON, S.N., BERSON, D.M., BROWN, T.M., COOPER, H.M., CZEISLER, C.A., FIGUEIRO, M.G., GAMLIN, P.D., LOCKLEY, S.W., O'HAGAN, J.B., PRICE, L.L., PROVENCIO, I., SKENE, D.J. and BRAINARD, G.C., 2014. Measuring and using light in the melanopsin age. _Trends in Neurosciences_, 37(1), pp.1-9. http://dx.doi.org/10.1016/j.tins.2013.10.004
+* [[[LUCAS2014,nofetch(Lucas et al. 2014)]]], LUCAS, R.J., PEIRSON, S.N., BERSON, D.M., BROWN, T.M., COOPER, H.M., CZEISLER, C.A., FIGUEIRO, M.G., GAMLIN, P.D., LOCKLEY, S.W., O'HAGAN, J.B., PRICE, L.L., PROVENCIO, I., SKENE, D.J. and BRAINARD, G.C., 2014. Measuring and using light in the melanopsin age. _Trends in Neurosciences_, 37(1), pp.1-9. http://dx.doi.org/10.1016/j.tins.2013.10.004
 
-* [[[NOWOZIN2017,Nowozin et al. 2017]]], NOWOZIN, C., WAHNSCHAFFE, A., RODENBECK, A., DE ZEEUW, J., HADEL, S., KOZAKOV, R., SCHOPP, H., MÜNCH, M. and KUNZ, D., 2017. Applying melanopic lux to measure biological light effects on melatonin suppression and subjective sleepiness. _Current Alzheimer Research_, 14(10), pp.1042-1052. http://dx.doi.org/10.2174/1567205014666170523094526
+* [[[NOWOZIN2017,nofetch(Nowozin et al. 2017)]]], NOWOZIN, C., WAHNSCHAFFE, A., RODENBECK, A., DE ZEEUW, J., HADEL, S., KOZAKOV, R., SCHOPP, H., MÜNCH, M. and KUNZ, D., 2017. Applying melanopic lux to measure biological light effects on melatonin suppression and subjective sleepiness. _Current Alzheimer Research_, 14(10), pp.1042-1052. http://dx.doi.org/10.2174/1567205014666170523094526
 
-* [[[PRAYAG2019,Prayag et al. 2019]]], PRAYAG, A.S., MÜNCH, M., AESCHBACH, D., CHELLAPPA, S.L. and GRONFIER, C., 2019. Light modulation of human clocks, wake, and sleep. _Clocks & Sleep_, 1(1), pp.193-208. http://dx.doi.org/10.3390/clockssleep1010017
+* [[[PRAYAG2019,nofetch(Prayag et al. 2019)]]], PRAYAG, A.S., MÜNCH, M., AESCHBACH, D., CHELLAPPA, S.L. and GRONFIER, C., 2019. Light modulation of human clocks, wake, and sleep. _Clocks & Sleep_, 1(1), pp.193-208. http://dx.doi.org/10.3390/clockssleep1010017
 
-* [[[PRICE2017,Price et al. 2017]]], PRICE, L., LYACHEV, A. and KHAZOVA, M., 2017. Optical performance characterization of light-logging actigraphy dosimeters. _JOSA A_, 34(4), pp.545-557. http://dx.doi.org/10.1364/JOSAA.34.000545
+* [[[PRICE2017,nofetch(Price et al. 2017)]]], PRICE, L., LYACHEV, A. and KHAZOVA, M., 2017. Optical performance characterization of light-logging actigraphy dosimeters. _JOSA A_, 34(4), pp.545-557. http://dx.doi.org/10.1364/JOSAA.34.000545
 
-* [[[PRICE2014,Price 2014]]], PRICE, L.L.A., 2014. On the role of exponential smoothing in circadian dosimetry. _Photochemistry and Photobiology_, 90(5), pp.1184-1192. http://dx.doi.org/10.1111/php.12282
+* [[[PRICE2014,nofetch(Price 2014)]]], PRICE, L.L.A., 2014. On the role of exponential smoothing in circadian dosimetry. _Photochemistry and Photobiology_, 90(5), pp.1184-1192. http://dx.doi.org/10.1111/php.12282
 
-* [[[PROVENCIO2000,Provencio et al. 2000]]], PROVENCIO, I., RODRIGUEZ, I.R., JIANG, G., HAYES, W.P., MOREIRA, E.F. and ROLLAG, M.D., 2000. A novel human opsin in the inner retina. _Journal of Neuroscience_, 20(2), pp.600-605. http://dx.doi.org/10.1523/JNEUROSCI.20-02-00600.2000
+* [[[PROVENCIO2000,nofetch(Provencio et al. 2000)]]], PROVENCIO, I., RODRIGUEZ, I.R., JIANG, G., HAYES, W.P., MOREIRA, E.F. and ROLLAG, M.D., 2000. A novel human opsin in the inner retina. _Journal of Neuroscience_, 20(2), pp.600-605. http://dx.doi.org/10.1523/JNEUROSCI.20-02-00600.2000
 
-* [[[SCHLANGEN2019,Schlangen et al. 2019]]], SCHLANGEN, L., PRICE, L., SLINEY, D. and SPITSCHAN, M., 2019. Report on the Workshop Use and Application of the new CIE S 026/E:2018, Metrology for ipRGC-influenced responses to light "specifying light for its eye-mediated non-visual effects in humans". In _Proceedings of the 29th Session of the CIE_ (pp. 114-118). Vienna: CIE. https://doi.org/10.25039/x46.2019
+* [[[SCHLANGEN2019,nofetch(Schlangen et al. 2019)]]], SCHLANGEN, L., PRICE, L., SLINEY, D. and SPITSCHAN, M., 2019. Report on the Workshop Use and Application of the new CIE S 026/E:2018, Metrology for ipRGC-influenced responses to light "specifying light for its eye-mediated non-visual effects in humans". In _Proceedings of the 29th Session of the CIE_ (pp. 114-118). Vienna: CIE. https://doi.org/10.25039/x46.2019
 
-* [[[SCHLANGEN2021,Schlangen and Price 2021]]], SCHLANGEN, L.J.M. and PRICE, L.L.A., 2021. The lighting environment, its metrology, and non-visual responses. _Frontiers in Neurology_, 12, p.624861. http://dx.doi.org/10.3389/fneur.2021.624861
+* [[[SCHLANGEN2021,nofetch(Schlangen and Price 2021)]]], SCHLANGEN, L.J.M. and PRICE, L.L.A., 2021. The lighting environment, its metrology, and non-visual responses. _Frontiers in Neurology_, 12, p.624861. http://dx.doi.org/10.3389/fneur.2021.624861
 
-* [[[SOUMAN2018,Souman et al. 2018]]], SOUMAN, J.L., BORRA, T., DE GOIJER, I., SCHLANGEN, L.J., VLASKAMP, B.N. and LUCASSEN, M.P., 2018. Spectral tuning of white light allows for strong reduction in melatonin suppression without changing illumination level or color temperature. _Journal of Biological Rhythms_, 33(4), pp.420-431. http://dx.doi.org/10.1177/0748730418784041
+* [[[SOUMAN2018,nofetch(Souman et al. 2018)]]], SOUMAN, J.L., BORRA, T., DE GOIJER, I., SCHLANGEN, L.J., VLASKAMP, B.N. and LUCASSEN, M.P., 2018. Spectral tuning of white light allows for strong reduction in melatonin suppression without changing illumination level or color temperature. _Journal of Biological Rhythms_, 33(4), pp.420-431. http://dx.doi.org/10.1177/0748730418784041
 
-* [[[SPITSCHAN2018,Spitschan and Woelders 2018]]], SPITSCHAN, M. and WOELDERS, T, 2018. The method of silent substitution for examining melanopsin contributions to pupil control. _Frontiers in Neurology_, 27(9), p.941. http://dx.doi.org/10.3389/fneur.2018.00941
+* [[[SPITSCHAN2018,nofetch(Spitschan and Woelders 2018)]]], SPITSCHAN, M. and WOELDERS, T, 2018. The method of silent substitution for examining melanopsin contributions to pupil control. _Frontiers in Neurology_, 27(9), p.941. http://dx.doi.org/10.3389/fneur.2018.00941
 
-* [[[SPITSCHAN2019,Spitschan 2019]]], SPITSCHAN, M., 2019. Photoreceptor inputs to pupil control. _Journal of Vision_, 19(9), pp.1-5. http://dx.doi.org/10.1167/19.9.5
+* [[[SPITSCHAN2019,nofetch(Spitschan 2019)]]], SPITSCHAN, M., 2019. Photoreceptor inputs to pupil control. _Journal of Vision_, 19(9), pp.1-5. http://dx.doi.org/10.1167/19.9.5
 
-* [[[TEKULVE2019,te Kulve et al. 2019]]], TE KULVE, M., SCHLANGEN, L.J.M. and VAN MARKEN LICHTENBELT, W.D., 2019. Early evening light mitigates sleep compromising physiological and alerting responses to subsequent late evening light. _Scientific Reports_, 9(1), pp.1-2. http://dx.doi.org/10.1038/s41598-019-52352-w
+* [[[TEKULVE2019,nofetch(te Kulve et al. 2019)]]], TE KULVE, M., SCHLANGEN, L.J.M. and VAN MARKEN LICHTENBELT, W.D., 2019. Early evening light mitigates sleep compromising physiological and alerting responses to subsequent late evening light. _Scientific Reports_, 9(1), pp.1-2. http://dx.doi.org/10.1038/s41598-019-52352-w
 
-* [[[WALMSLEY2015,Walmsley et al. 2015]]], WALMSLEY L, HANNA L, MOULAND J, MARTIAL F, WEST A, SMEDLEY AR, BECHTOLD DA, WEBB AR, LUCAS RJ, and BROWN TM., 2015. Colour as a signal for entraining the mammalian circadian clock. _PLoS biology_, 13(4), pp: e1002127:1-20. http://dx.doi.org/10.1371/journal.pbio.1002127
+* [[[WALMSLEY2015,nofetch(Walmsley et al. 2015)]]], WALMSLEY L, HANNA L, MOULAND J, MARTIAL F, WEST A, SMEDLEY AR, BECHTOLD DA, WEBB AR, LUCAS RJ, and BROWN TM., 2015. Colour as a signal for entraining the mammalian circadian clock. _PLoS biology_, 13(4), pp: e1002127:1-20. http://dx.doi.org/10.1371/journal.pbio.1002127
 
-* [[[WRIGHT2013,Wright Jr et al. 2013]]], WRIGHT JR, K.P., MCHILL, A.W., BIRKS, B.R., GRIFFIN, B.R., RUSTERHOLZ, T. and CHINOY, E.D., 2013. Entrainment of the human circadian clock to the natural light-dark cycle. _Current Biology_, 23(16), pp.1554-1558. http://dx.doi.org/10.1016/j.cub.2013.06.039
+* [[[WRIGHT2013,nofetch(Wright Jr et al. 2013)]]], WRIGHT JR, K.P., MCHILL, A.W., BIRKS, B.R., GRIFFIN, B.R., RUSTERHOLZ, T. and CHINOY, E.D., 2013. Entrainment of the human circadian clock to the natural light-dark cycle. _Current Biology_, 23(16), pp.1554-1558. http://dx.doi.org/10.1016/j.cub.2013.06.039

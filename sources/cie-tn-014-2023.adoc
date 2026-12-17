@@ -36,6 +36,8 @@ This Technical Note has been prepared by CIE Division Reporter 3-36 of Division 
 
 Any mention of organizations or products does not imply endorsement by the CIE. Whilst every care has been taken in the compilation of any lists, up to the time of going to press, these may not be comprehensive.
 
+<<<
+
 This Technical Note has been prepared by DR 3-36, "Luminance Measurement for UGR". The reportership comes under Division 3 "Interior Environment and Lighting Design". The author of this Technical Note is:
 
 [cols="2,2",width=50%]
@@ -50,6 +52,8 @@ The following experts are gratefully acknowledged for the measurement setup and 
 | Embrechts, M | The Netherlands
 | Klej, A. | The Netherlands
 |===
+
+<<<
 
 [[summary]]
 [%unnumbered]
@@ -393,18 +397,18 @@ Technical Report CIE 232:2019 provides a supplement to the UGR calculation to de
 [bibliography]
 == References
 
-* [[[CIE1983,CIE 1983]]], CIE 1983. _CIE 055:1983. Discomfort glare in the interior working environment_. Vienna: CIE. ISBN: 978 92 9034 055 3.
+* [[[CIE1983,nofetch(CIE 1983)]]], CIE 1983. _CIE 055:1983. Discomfort glare in the interior working environment_. Vienna: CIE. ISBN: 978 92 9034 055 3.
 
-* [[[CIE1995,CIE 1995]]], CIE 1995. _CIE 117:1995. Discomfort Glare in Interior Lighting_. Vienna: CIE. ISBN: 978 3 900734 70 1.
+* [[[CIE1995,nofetch(CIE 1995)]]], CIE 1995. _CIE 117:1995. Discomfort Glare in Interior Lighting_. Vienna: CIE. ISBN: 978 3 900734 70 1.
 
-* [[[CIE2010,CIE 2010]]], CIE 2010. _CIE 190:2010. Calculation and presentation of unified glare rating tables for indoor lighting luminaires_. Vienna: CIE. ISBN: 978 3 901906 87 9.
+* [[[CIE2010,nofetch(CIE 2010)]]], CIE 2010. _CIE 190:2010. Calculation and presentation of unified glare rating tables for indoor lighting luminaires_. Vienna: CIE. ISBN: 978 3 901906 87 9.
 
-* [[[CIE2015,CIE 2015]]], CIE 2015. _CIE S 025:2015. Test Method for LED Lamps, LED Luminaires and LED Modules_. Vienna: CIE.
+* [[[CIE2015,nofetch(CIE 2015)]]], CIE 2015. _CIE S 025:2015. Test Method for LED Lamps, LED Luminaires and LED Modules_. Vienna: CIE.
 
-* [[[CIE2019,CIE 2019]]], CIE 2019. _CIE 232:2019. Discomfort caused by glare from luminaires with a non-uniform source luminance_. Vienna: CIE. https://doi.org/10.25039/TR.232.2019
+* [[[CIE2019,nofetch(CIE 2019)]]], CIE 2019. _CIE 232:2019. Discomfort caused by glare from luminaires with a non-uniform source luminance_. Vienna: CIE. https://doi.org/10.25039/TR.232.2019
 
-* [[[CIE2021,CIE 2021]]], CIE 2021. _CIE 244:2021. Characterization of Imaging Luminance Measurement Devices (ILMDs)_. Vienna: CIE. https://doi.org/10.25039/TR.244.2021
+* [[[CIE2021,nofetch(CIE 2021)]]], CIE 2021. _CIE 244:2021. Characterization of Imaging Luminance Measurement Devices (ILMDs)_. Vienna: CIE. https://doi.org/10.25039/TR.244.2021
 
-* [[[CIE2023,CIE 2023]]], CIE 2023. _TC 2-86 Glare Measurement by Imaging Luminance Measurement Device (ILMD)_. [Online]. [Accessed 13 April 2023]. Available from: https://cie.co.at/technicalcommittees/glare-measurement-imaging-luminance-measurement-device-ilmd
+* [[[CIE2023,nofetch(CIE 2023)]]], CIE 2023. _TC 2-86 Glare Measurement by Imaging Luminance Measurement Device (ILMD)_. [Online]. [Accessed 13 April 2023]. Available from: https://cie.co.at/technicalcommittees/glare-measurement-imaging-luminance-measurement-device-ilmd
 
-* [[[FUNKE2021,Funke 2021]]], FUNKE, C. 2021. Deutsche Lichttechnische Gesellschaft e.V.: _Praktische Anwendung des korrigierten UGR-Verfahrens nach CIE 232:2019_, Licht2021 Tagungsband, LiTG: Berlin, 2021. ISBN 978-3-927787-98-8
+* [[[FUNKE2021,nofetch(Funke 2021)]]], FUNKE, C. 2021. Deutsche Lichttechnische Gesellschaft e.V.: _Praktische Anwendung des korrigierten UGR-Verfahrens nach CIE 232:2019_, Licht2021 Tagungsband, LiTG: Berlin, 2021. ISBN 978-3-927787-98-8
