@@ -63,11 +63,11 @@ While the MacAdam ellipses served for many years for fluorescent lamps with only
 
 [[figure-1]]
 .Specification for the chromaticity tolerances of linear fluorescent lamps as given in IEC 60081 using five-step MacAdam ellipses (IEC, 1997)
-image::cie-tn-001-2014/fig1.png[]
+image::cie-tn-001-2014/fig1.png[width=324pt]
 
 [[figure-2]]
 .MacAdam ellipses (10 times of the scale) plotted in CIE 1931 (x,y) chromaticity diagram (left) and CIE 1976 (u',v') chromaticity diagram (right)
-image::cie-tn-001-2014/fig2.png[]
+image::cie-tn-001-2014/fig2.png[width=432pt]
 
 == Alternative to MacAdam Ellipses
 
@@ -83,7 +83,7 @@ sqrt((u' - u'_c)^2 + (v' - v'_c)^2) = r
 
 [[figure-3]]
 .Five-step MacAdam ellipses in IEC 60081 (IEC, 1997) and circles (radius 0,0055) in the CIE 1976 (u',v') chromaticity diagram
-image::cie-tn-001-2014/fig3.png[]
+image::cie-tn-001-2014/fig3.png[width=302pt]
 
 === n-step u'v' circle
 
