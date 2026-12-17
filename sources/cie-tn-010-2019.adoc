@@ -88,8 +88,7 @@ The purpose of this document is to provide guidance to manufacturers, laboratori
 
 electric light source having at least 80 % luminous flux within a solid angle of stem:[π] sr (corresponding to a cone with angle of 120°)
 
-[.source]
-<<IEC60050-845>>, 845-27-070, modified: "lamp" replaced by "light source"footnote:[Under preparation. Stage at the time of publication: IEC CDV 60050-845:2018.]
+{empty}[SOURCE: IEC 60050-845:–footnote:[Under preparation. Stage at the time of publication: IEC CDV 60050-845:2018.], 845-27-070 – modified: "lamp" replaced by "light source"]
 
 [[clause-2-2]]
 === optical beam axis
@@ -102,30 +101,27 @@ NOTE: The optical beam axis is not necessarily the same as the lamp axis through
 .Relation between optical beam axis, geometrical-mechanical axis, peak intensity and centre beam intensity
 image::cie-tn-010-2019/fig1.png[]
 
-[.source]
-<<IEC60050-845>>, 845-27-071footnote:[Under preparation. Stage at the time of publication: IEC CDV 60050-845:2018.]
+{empty}[SOURCE: IEC 60050-845:–footnote:[Under preparation. Stage at the time of publication: IEC CDV 60050-845:2018.], 845-27-071]
 
 [[clause-2-3]]
 === beam angle
 
 angle between two imaginary lines in a plane through the optical beam axis, such that these lines pass through the centre of the front face of the device and through points at which the luminous intensity is 50 % of the centre beam intensity
 
-NOTE 1: Beam angle is expressed in degrees (°).
+NOTE: Beam angle is expressed in degrees (°).
 
-NOTE 2: The beam angle is a full angle measure, not a half angle measure.
+NOTE: The beam angle is a full angle measure, not a half angle measure.
 
-[.source]
-<<IEC60050-845>>, 845-27-072footnote:[Under preparation. Stage at the time of publication: IEC CDV 60050-845:2018.]
+{empty}[SOURCE: IEC 60050-845:–footnote:[Under preparation. Stage at the time of publication: IEC CDV 60050-845:2018.], 845-27-072]
 
 [[clause-2-4]]
 === peak intensity
 
 highest value of the luminous intensity in the optical beam
 
-NOTE 1: The peak intensity is expressed in candela (cd).
+NOTE: The peak intensity is expressed in candela (cd).
 
-[.source]
-<<IEC60050-845>>, 845-27-075
+{empty}[SOURCE: IEC 60050-845:–footnote:[Under preparation. Stage at the time of publication: IEC CDV 60050-845:2018.], 845-27-075]
 
 [[clause-2-5]]
 === centre beam intensity
@@ -134,10 +130,9 @@ stem:[I]~c~
 
 value of the luminous intensity measured on the optical beam axis
 
-NOTE 1: The centre beam intensity is expressed in candela (cd).
+NOTE: The centre beam intensity is expressed in candela (cd).
 
-[.source]
-<<IEC60050-845>>, 845-27-073
+{empty}[SOURCE: IEC 60050-845:–footnote:[Under preparation. Stage at the time of publication: IEC CDV 60050-845:2018.], 845-27-073]
 
 [[clause-3]]
 == Goniophotometry of the light source
