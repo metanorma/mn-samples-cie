@@ -31,6 +31,11 @@ labels, and the document identifier in the source's `CIE TN nnn:yyyy` form.
   not transcribed as body content.
 * The printed `CONTENTS` page is generated from `:toc:` and is not transcribed.
 * The CIE logo on each cover is a trademark and is not reproduced.
+* CIE prints the reference list as unnumbered author-date paragraphs; each entry
+  is a pre-formatted Metanorma reference (`nofetch(...)`) so the ISO base does
+  not auto-fetch or re-order it.
+* The page breaks CIE prints before the participant/author list and before
+  `CONTENTS` are transcribed as `<<<`.
 * The clause titled `Introduction` carries `[heading=clause]`, following the
   idiom already used in mn-samples-iec. Without it the ISO base renders
   `Introduction` as an unnumbered preface element and every following clause
