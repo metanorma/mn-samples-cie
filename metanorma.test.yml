@@ -1,0 +1,11 @@
+---
+# Subset used by the metanorma-cli release smoke gate
+# (metanorma-cli#391): one complete CIE Technical Note, small enough for CI.
+metanorma:
+  source:
+    files:
+      - sources/cie-tn-001-2014.adoc
+
+  collection:
+    organization: "International Commission on Illumination"
+    name: "CIE samples (CI smoke subset)"
