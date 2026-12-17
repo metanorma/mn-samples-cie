@@ -10,27 +10,22 @@ permissions:
   contents: read
 
 jobs:
-  site-generate:
-    name: Generate on ${{ matrix.os }}
-    runs-on: ${{ matrix.os }}
-    concurrency:
-      group: '${{ github.workflow }}-${{ matrix.os }}-${{ github.head_ref || github.ref_name }}'
-      cancel-in-progress: true
-    strategy:
-      fail-fast: false
-      matrix:
-        os: [ ubuntu-latest, windows-latest, macos-latest ]
+  build:
+    runs-on: ubuntu-latest
+    container:
+      image: metanorma/metanorma:latest
+    env:
+      BUNDLE_GEMFILE: Gemfile
     steps:
       - name: Checkout
         uses: actions/checkout@v6
         with:
           submodules: true
 
-      - name: Set up Ruby
-        uses: ruby/setup-ruby@v1
-        with:
-          ruby-version: '4.0'
-          bundler-cache: true
+      - name: Install the repo bundle
+        run: bundle install --jobs 4
+        env:
+          RUBYOPT: ""
 
       - name: Metanorma generate site
         uses: actions-mn/build-and-publish@main
@@ -38,7 +33,9 @@ jobs:
           agree-to-terms: true
           use-bundler: true
           destination: artifact
-          artifact-name: ${{ github.event.repository.name }}-${{ runner.os }}
+          artifact-name: mn-samples-cie
+          cache-site-for-manifest: metanorma.yml
+          cache-extra-input: Gemfile.lock
 
       - name: Verify generated CIE site
         shell: bash
@@ -55,7 +52,7 @@ jobs:
 
   deploy-pages:
     if: github.event_name == 'push' && github.ref == 'refs/heads/main'
-    needs: site-generate
+    needs: build
     runs-on: ubuntu-latest
     permissions:
       pages: write
@@ -69,10 +66,10 @@ jobs:
         with:
           enablement: true
 
-      - name: Download Linux site artifact
+      - name: Download site artifact
         uses: actions/download-artifact@v4
         with:
-          name: mn-samples-cie-Linux
+          name: mn-samples-cie
           path: dist
 
       - name: Upload Pages artifact

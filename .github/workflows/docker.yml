@@ -27,9 +27,6 @@ jobs:
         with:
           submodules: true
 
-      - name: Install build deps for native gem extensions
-        run: apt-get update -y && apt-get install -y --no-install-recommends build-essential libssl-dev
-
       - name: Install the repo bundle
         run: bundle install --jobs 4
         env:
@@ -42,6 +39,8 @@ jobs:
           use-bundler: true
           destination: artifact
           artifact-name: mn-samples-cie-docker
+          cache-site-for-manifest: metanorma.yml
+          cache-extra-input: Gemfile.lock
 
       - name: Verify generated CIE site
         shell: bash
