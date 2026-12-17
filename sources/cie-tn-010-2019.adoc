@@ -232,7 +232,7 @@ Declare beam angle as: 25° +
 Peak intensity (before trans.): 1 054,2 cd +
 Peak intensity (after trans.): 1 054,2 cd +
 Centre-beam intensity: 1 054,2 cd
-| image::cie-tn-010-2019/curve-01.png[]
+| image:cie-tn-010-2019/curve-01.png[]
 
 | 2
 a| *Rotationally symmetric, narrow beam*
@@ -247,7 +247,7 @@ Declare beam angle as: 37° +
 Peak intensity (before trans.): 860,62 cd +
 Peak intensity (after trans.): 859,34 cd +
 Centre-beam intensity: 859,34 cd
-| image::cie-tn-010-2019/curve-02.png[]
+| image:cie-tn-010-2019/curve-02.png[]
 
 | 3
 a| *Rotationally symmetric, intermediate beam*
@@ -262,7 +262,7 @@ Declare beam angle as: 57° +
 Peak intensity (before trans.): 157,40 cd +
 Peak intensity (after trans.): 157,40 cd +
 Centre-beam intensity: 157,21 cd
-| image::cie-tn-010-2019/curve-03.png[]
+| image:cie-tn-010-2019/curve-03.png[]
 
 | 4
 a| *Rotationally symmetric, wide beam*
@@ -277,7 +277,7 @@ Declare beam angle as: 99° x 94° +
 Peak intensity (before trans.): 3 635,0 cd +
 Peak intensity (after trans.): 3 631,1 cd +
 Centre-beam intensity: 3 626,7 cd
-| image::cie-tn-010-2019/curve-04.png[]
+| image:cie-tn-010-2019/curve-04.png[]
 
 | 5
 a| *Quadrantal symmetry*
@@ -292,7 +292,7 @@ Declare beam angle as: 99° +
 Peak intensity (before trans.): 2 675,1 cd +
 Peak intensity (after trans.): 2 674,5 cd +
 Centre-beam intensity: 2 277,4 cd
-| image::cie-tn-010-2019/curve-05.png[]
+| image:cie-tn-010-2019/curve-05.png[]
 
 | 6
 a| *Off-axis lamp*
@@ -307,7 +307,7 @@ Declare beam angle as: 32° x 27° +
 Peak intensity (before trans.): 551,66 cd +
 Peak intensity (after trans.): 549,33 cd +
 Centre-beam intensity: 506,08 cd
-| image::cie-tn-010-2019/curve-06.png[]
+| image:cie-tn-010-2019/curve-06.png[]
 
 | 7
 a| *Depressed centre*
@@ -322,7 +322,7 @@ Declare beam angle as: 86° +
 Peak intensity (before trans.): 21 906 cd +
 Peak intensity (after trans.): 21 863 cd +
 Centre-beam intensity: 17 049 cd
-| image::cie-tn-010-2019/curve-07.png[]
+| image:cie-tn-010-2019/curve-07.png[]
 
 | 8
 a| *Complex #1*
@@ -337,7 +337,7 @@ Declare beam angle as: 80° +
 Peak intensity (before trans.): 1 664,1 cd +
 Peak intensity (after trans.): 1 646,0 cd +
 Centre-beam intensity: 1 396,6 cd
-| image::cie-tn-010-2019/curve-08.png[]
+| image:cie-tn-010-2019/curve-08.png[]
 
 | 9
 a| *Complex #2*
@@ -352,7 +352,7 @@ Declare beam angle as: 35° +
 Peak intensity (before trans.): 560,52 cd +
 Peak intensity (after trans.): 559,91 cd +
 Centre-beam intensity: 549,68 cd
-| image::cie-tn-010-2019/curve-09.png[]
+| image:cie-tn-010-2019/curve-09.png[]
 |===
 
 [[references]]

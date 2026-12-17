@@ -47,6 +47,7 @@ jobs:
             test -s "_site/documents/$doc.xml"
           done
           grep -q 'flavor="cie"' _site/documents/cie-tn-001-2014.xml
+          grep -q 'filename="images/cie-tn-010-2019/curve-01.png"' _site/documents/cie-tn-010-2019.xml
           grep -q 'CIE TN 001:2014' _site/documents/cie-tn-001-2014.html
           grep -q 'International Commission on Illumination' _site/documents/cie-tn-001-2014.html
 
