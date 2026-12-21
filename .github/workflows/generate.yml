@@ -53,6 +53,7 @@ jobs:
           grep -q 'International Commission on Illumination' _site/documents/cie-tn-001-2014.html
           ! grep -q '(informative)' _site/documents/cie-tn-010-2019.html
           grep -q 'Annex A' _site/documents/cie-tn-010-2019.html
+          grep -Fq 'polychromatic white light [with] a spectrum that, like natural daylight' _site/documents/cie-tn-015-2023.html
 
   deploy-pages:
     if: github.event_name == 'push' && github.ref == 'refs/heads/main'
