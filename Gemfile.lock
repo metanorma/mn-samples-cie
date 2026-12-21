@@ -952,7 +952,7 @@ GEM
       webrick (~> 1.7)
       webrobots (~> 0.1.2)
     memo_wise (1.13.0)
-    metanorma (3.6.7)
+    metanorma (3.6.8)
       addressable (~> 2.8)
       asciidoctor (~> 2.0.0)
       base64
@@ -2125,7 +2125,7 @@ CHECKSUMS
   matrix (0.4.3) sha256=a0d5ab7ddcc1973ff690ab361b67f359acbb16958d1dc072b8b956a286564c5b
   mechanize (2.14.3) sha256=077f891f4569ccbb2abe11dc95e5164ad8ec415be64f021e4055a4fe27a5ff32
   memo_wise (1.13.0) sha256=30220c38c4cef410849bc73553c58664dc2c91c6379e4a1df22aea02358b716b
-  metanorma (3.6.7) sha256=0de7dcdb10791a99ce923de4a8beac227eaef6bd76249202cdb281d67a33d0e9
+  metanorma (3.6.8) sha256=431664bf55f845050a51354bb286589a38f44ff3186216a1141b855b96b4f18c
   metanorma-bipm (2.9.19) sha256=7b7032d0fc4d8214512a3d29a8fb3eec453a2de8385b254a66f638c7780657da
   metanorma-cc (2.9.13) sha256=89b567c57ecb26426b51d303433b27acc09d1b3f63e4f65f55d7e98f72de7b30
   metanorma-cie (0.1.6) sha256=e12e0d7f6ca57eda0278100186afd4802524ed3c41113fd71995b9a62fd69b23
