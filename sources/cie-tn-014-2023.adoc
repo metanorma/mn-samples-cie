@@ -80,7 +80,7 @@ Rigorously speaking, an "image" is a representation of the set of measurements w
 
 [[figure-1]]
 .Overview of the measurement and image processing steps that are required to obtain the effective projected area and effective luminance (Figure 2 of CIE 232:2019)
-image::cie-tn-014-2023/fig1.png[width=453pt]
+image::cie-tn-014-2023/fig1.png[alt="Overview of the measurement and image processing steps required to obtain the effective projected area and effective luminance",width=453pt]
 
 [NOTE]
 ====
@@ -136,7 +136,7 @@ The example measurement setup is shown in <<figure-2>>. The ILMD is positioned a
 
 [[figure-2]]
 .Measurement setup for image centre aligned with luminaire centre
-image::cie-tn-014-2023/fig2.png[width=339pt]
+image::cie-tn-014-2023/fig2.png[alt="Measurement setup for image centre aligned with luminaire centre",width=339pt]
 
 [NOTE]
 ====
@@ -155,7 +155,7 @@ The ILMD is positioned at a distance far enough from the luminous source to ensu
 
 [[figure-3]]
 .Measurement setup for large measurement distance
-image::cie-tn-014-2023/fig3.png[width=333pt]
+image::cie-tn-014-2023/fig3.png[alt="Measurement setup for large measurement distance",width=333pt]
 
 [NOTE]
 ====
@@ -221,11 +221,11 @@ Both images use the same logarithmic scale. In case of three stacked ND filters,
 
 [[figure-4]]
 .HDR luminance images of a linear LED luminaire, captured with either three (left image) or two (right image) stacked ND filters to avoid over exposure by the LEDs
-image::cie-tn-014-2023/fig4.png[width=448pt]
+image::cie-tn-014-2023/fig4.png[alt="HDR luminance images of a linear LED luminaire captured with three or two stacked ND filters",width=448pt]
 
 [[figure-5]]
 .Close-up view of the right HDR luminance image of <<figure-4>>
-image::cie-tn-014-2023/fig5.png[width=301pt]
+image::cie-tn-014-2023/fig5.png[alt="Close-up view of the right HDR luminance image of Figure 4",width=301pt]
 
 [[clause-4]]
 == Luminance image processing
@@ -317,7 +317,7 @@ In principle, the three dimensions stem:[L], stem:[W], stem:[D] can be obtained 
 
 [[figure-6]]
 .A rectangular block shaped luminous source with dimensions stem:[L] (length), stem:[W] (width) and stem:[D] (depth), as defined in (CIE 1983)
-image::cie-tn-014-2023/fig6.png[width=214pt]
+image::cie-tn-014-2023/fig6.png[alt="Rectangular block shaped luminous source with dimensions L, W and D",width=214pt]
 
 [NOTE]
 ====
@@ -333,7 +333,7 @@ The measurement and analysis protocol is illustrated by two examples: a square o
 
 [[figure-7]]
 .A square office lighting luminaire
-image::cie-tn-014-2023/fig7.png[width=157pt]
+image::cie-tn-014-2023/fig7.png[alt="Square office lighting luminaire",width=157pt]
 
 [NOTE]
 ====
@@ -344,7 +344,7 @@ The rectangular luminaire for linear lighting systems contains a single row of L
 
 [[figure-8]]
 .A rectangular luminaire for linear lighting applications
-image::cie-tn-014-2023/fig8.png[width=423pt]
+image::cie-tn-014-2023/fig8.png[alt="Rectangular luminaire for linear lighting applications",width=423pt]
 
 [NOTE]
 ====
@@ -355,7 +355,7 @@ In the following, the glare source dimensions of these two luminaires are checke
 
 [[figure-9]]
 .Examples of original luminance images (left) and filtered luminance images (right) of the square luminaire (top) and the linear luminaire (bottom)
-image::cie-tn-014-2023/fig9.png[width=453pt]
+image::cie-tn-014-2023/fig9.png[alt="Original and filtered luminance images of the square and linear luminaires",width=453pt]
 
 [NOTE]
 ====

@@ -99,7 +99,7 @@ NOTE: The optical beam axis is not necessarily the same as the lamp axis through
 
 [[figure-1]]
 .Relation between optical beam axis, geometrical-mechanical axis, peak intensity and centre beam intensity
-image::cie-tn-010-2019/fig1.png[]
+image::cie-tn-010-2019/fig1.png[alt="Relation between optical beam axis, geometrical-mechanical axis, peak intensity and centre beam intensity"]
 
 {empty}[SOURCE: IEC 60050-845:–footnote:[Under preparation. Stage at the time of publication: IEC CDV 60050-845:2018.], 845-27-071]
 
@@ -227,7 +227,7 @@ Declare beam angle as: 25° +
 Peak intensity (before trans.): 1 054,2 cd +
 Peak intensity (after trans.): 1 054,2 cd +
 Centre-beam intensity: 1 054,2 cd
-| image:cie-tn-010-2019/curve-01.png[width=142pt]
+| image:cie-tn-010-2019/curve-01.png[alt="Luminous intensity distribution curve 1 (rotational symmetry, narrow beam, symmetrized data; pre-transformation)",width=142pt]
 
 | 2
 a| *Rotationally symmetric, narrow beam*
@@ -242,7 +242,7 @@ Declare beam angle as: 37° +
 Peak intensity (before trans.): 860,62 cd +
 Peak intensity (after trans.): 859,34 cd +
 Centre-beam intensity: 859,34 cd
-| image:cie-tn-010-2019/curve-02.png[width=142pt]
+| image:cie-tn-010-2019/curve-02.png[alt="Luminous intensity distribution curve 2 (rotationally symmetric, narrow beam; pre-transformation)",width=142pt]
 
 | 3
 a| *Rotationally symmetric, intermediate beam*
@@ -257,7 +257,7 @@ Declare beam angle as: 57° +
 Peak intensity (before trans.): 157,40 cd +
 Peak intensity (after trans.): 157,40 cd +
 Centre-beam intensity: 157,21 cd
-| image:cie-tn-010-2019/curve-03.png[width=142pt]
+| image:cie-tn-010-2019/curve-03.png[alt="Luminous intensity distribution curve 3 (rotationally symmetric, intermediate beam; pre-transformation)",width=142pt]
 
 | 4
 a| *Rotationally symmetric, wide beam*
@@ -272,7 +272,7 @@ Declare beam angle as: 99° x 94° +
 Peak intensity (before trans.): 3 635,0 cd +
 Peak intensity (after trans.): 3 631,1 cd +
 Centre-beam intensity: 3 626,7 cd
-| image:cie-tn-010-2019/curve-04.png[width=142pt]
+| image:cie-tn-010-2019/curve-04.png[alt="Luminous intensity distribution curve 4 (rotationally symmetric, wide beam; pre-transformation)",width=142pt]
 
 | 5
 a| *Quadrantal symmetry*
@@ -287,7 +287,7 @@ Declare beam angle as: 99° +
 Peak intensity (before trans.): 2 675,1 cd +
 Peak intensity (after trans.): 2 674,5 cd +
 Centre-beam intensity: 2 277,4 cd
-| image:cie-tn-010-2019/curve-05.png[width=142pt]
+| image:cie-tn-010-2019/curve-05.png[alt="Luminous intensity distribution curve 5 (quadrantal symmetry; pre-transformation)",width=142pt]
 
 | 6
 a| *Off-axis lamp*
@@ -302,7 +302,7 @@ Declare beam angle as: 32° x 27° +
 Peak intensity (before trans.): 551,66 cd +
 Peak intensity (after trans.): 549,33 cd +
 Centre-beam intensity: 506,08 cd
-| image:cie-tn-010-2019/curve-06.png[width=142pt]
+| image:cie-tn-010-2019/curve-06.png[alt="Luminous intensity distribution curve 6 (off-axis lamp; pre-transformation)",width=142pt]
 
 | 7
 a| *Depressed centre*
@@ -317,7 +317,7 @@ Declare beam angle as: 86° +
 Peak intensity (before trans.): 21 906 cd +
 Peak intensity (after trans.): 21 863 cd +
 Centre-beam intensity: 17 049 cd
-| image:cie-tn-010-2019/curve-07.png[width=142pt]
+| image:cie-tn-010-2019/curve-07.png[alt="Luminous intensity distribution curve 7 (depressed centre; pre-transformation)",width=142pt]
 
 | 8
 a| *Complex #1*
@@ -332,7 +332,7 @@ Declare beam angle as: 80° +
 Peak intensity (before trans.): 1 664,1 cd +
 Peak intensity (after trans.): 1 646,0 cd +
 Centre-beam intensity: 1 396,6 cd
-| image:cie-tn-010-2019/curve-08.png[width=142pt]
+| image:cie-tn-010-2019/curve-08.png[alt="Luminous intensity distribution curve 8 (complex #1; pre-transformation)",width=142pt]
 
 | 9
 a| *Complex #2*
@@ -347,7 +347,7 @@ Declare beam angle as: 35° +
 Peak intensity (before trans.): 560,52 cd +
 Peak intensity (after trans.): 559,91 cd +
 Centre-beam intensity: 549,68 cd
-| image:cie-tn-010-2019/curve-09.png[width=142pt]
+| image:cie-tn-010-2019/curve-09.png[alt="Luminous intensity distribution curve 9 (complex #2; pre-transformation)",width=142pt]
 |===
 
 [[references]]
