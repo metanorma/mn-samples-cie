@@ -1015,7 +1015,7 @@ GEM
       metanorma-plugin-lutaml (~> 0.7, >= 0.7.74)
       metanorma-plugin-plantuml (~> 1.0.0)
       nokogiri
-    metanorma-cie (0.1.5)
+    metanorma-cie (0.1.6)
       metanorma-iso (>= 3.4.2)
       pubid (~> 2.0.3)
     metanorma-cli (1.19.9)
@@ -2128,7 +2128,7 @@ CHECKSUMS
   metanorma (3.6.7) sha256=0de7dcdb10791a99ce923de4a8beac227eaef6bd76249202cdb281d67a33d0e9
   metanorma-bipm (2.9.19) sha256=7b7032d0fc4d8214512a3d29a8fb3eec453a2de8385b254a66f638c7780657da
   metanorma-cc (2.9.13) sha256=89b567c57ecb26426b51d303433b27acc09d1b3f63e4f65f55d7e98f72de7b30
-  metanorma-cie (0.1.5) sha256=134ed465171a92f5b4232c1dd3803989226ca8aade3bc7eeb741f853362f8666
+  metanorma-cie (0.1.6) sha256=e12e0d7f6ca57eda0278100186afd4802524ed3c41113fd71995b9a62fd69b23
   metanorma-cli (1.19.9) sha256=601ad9426afedb291b8f976dc756ef0e9c5b896cd4195f13935f2165a0b216ba
   metanorma-gb (1.5.36) sha256=21acb20e08b2e3afe52e95120b7ddf10193febcec189d38920fde5654e0bd337
   metanorma-iec (2.9.16) sha256=d31ce564dfdfa63496cf1ac431c51583366c529c35b4fd5e4831f962a17a3d7f
