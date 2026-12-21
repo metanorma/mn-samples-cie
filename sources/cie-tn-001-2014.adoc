@@ -25,6 +25,7 @@
 :mn-output-extensions: xml,html,pdf,rxl
 :local-cache-only:
 :data-uri-image:
+:presentation-metadata-cie-preface-roman-case: upper
 
 [[foreword]]
 .Foreword
