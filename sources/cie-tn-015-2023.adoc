@@ -177,7 +177,7 @@ TB's main evidence is also presented in <<figure-1>>. He showed in humans that m
 
 [[figure-1]]
 .Normalized responses for human eye exposures of >2 h during evening and night can be described using melanopic EDI, in adults without pharmacologically dilated pupils
-image::cie-tn-015-2023/fig1.png[width=173pt]
+image::cie-tn-015-2023/fig1.png[alt="Normalized responses for human eye exposures of more than 2 h during evening and night described using melanopic EDI",width=173pt]
 
 [NOTE]
 ====

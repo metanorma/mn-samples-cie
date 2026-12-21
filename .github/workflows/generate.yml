@@ -27,6 +27,16 @@ jobs:
         env:
           RUBYOPT: ""
 
+      - name: Install PDF text tools
+        shell: bash
+        run: |
+          if ! command -v pdftotext >/dev/null 2>&1; then
+            SUDO=""
+            command -v sudo >/dev/null 2>&1 && SUDO="sudo"
+            $SUDO apt-get update -qq
+            $SUDO apt-get install -y -qq --no-install-recommends poppler-utils
+          fi
+
       - name: Metanorma generate site
         uses: actions-mn/build-and-publish@main
         with:
@@ -54,6 +64,16 @@ jobs:
           ! grep -q '(informative)' _site/documents/cie-tn-010-2019.html
           grep -q 'Annex A' _site/documents/cie-tn-010-2019.html
           grep -Fq 'polychromatic white light [with] a spectrum that, like natural daylight' _site/documents/cie-tn-015-2023.html
+          pdftotext _site/documents/cie-tn-001-2014.pdf /tmp/cie-tn-001-2014.txt
+          grep -Fq 'CIE TN 001:2014' /tmp/cie-tn-001-2014.txt
+          pdftotext _site/documents/cie-tn-010-2019.pdf /tmp/cie-tn-010-2019.txt
+          grep -Fq 'Annex A' /tmp/cie-tn-010-2019.txt
+          ! grep -Fq '(informative)' /tmp/cie-tn-010-2019.txt
+          pdftotext _site/documents/cie-tn-015-2023.pdf /tmp/cie-tn-015-2023.txt
+          grep -Fq 'CIE TN 015:2023' /tmp/cie-tn-015-2023.txt
+          grep -Fq 'polychromatic white light [with] a spectrum' /tmp/cie-tn-015-2023.txt
+          pdftotext _site/documents/cie-tn-016-2026.pdf /tmp/cie-tn-016-2026.txt
+          grep -Fq 'ENLIGHT' /tmp/cie-tn-016-2026.txt
 
   deploy-pages:
     if: github.event_name == 'push' && github.ref == 'refs/heads/main'
